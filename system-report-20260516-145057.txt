@@ -1,0 +1,49 @@
+============================================
+   SYSTEM HEALTH REPORT - Sat May 16 14:50:57 UTC 2026
+   Host: DESKTOP-6VM24TE
+============================================
+
+📊 CPU INFO:
+  Model:  Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+  Cores: 8
+  Load:   0.00, 0.00, 0.00
+
+💾 MEMORY:
+  Total: 7.6Gi | Used: 535Mi | Free: 6.6Gi | Usage: 7039.5%
+
+💿 DISK:
+  /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2 Total:3.9G   Used:0      Free:3.9G   Usage:0%
+  /mnt/wsl             Total:3.9G   Used:4.0K   Free:3.9G   Usage:1%
+  /usr/lib/wsl/drivers Total:252G   Used:134G   Free:119G   Usage:53%
+  /                    Total:1007G  Used:12G    Free:945G   Usage:2%
+  /mnt/wslg            Total:3.9G   Used:76K    Free:3.9G   Usage:1%
+  /usr/lib/wsl/lib     Total:3.9G   Used:0      Free:3.9G   Usage:0%
+  /init                Total:3.8G   Used:2.7M   Free:3.8G   Usage:1%
+  /run                 Total:3.9G   Used:552K   Free:3.9G   Usage:1%
+  /run/lock            Total:3.9G   Used:0      Free:3.9G   Usage:0%
+  /run/shm             Total:3.9G   Used:0      Free:3.9G   Usage:0%
+  /mnt/wslg/versions.txt Total:3.9G   Used:76K    Free:3.9G   Usage:1%
+  /mnt/wslg/doc        Total:3.9G   Used:76K    Free:3.9G   Usage:1%
+  /mnt/c               Total:252G   Used:134G   Free:119G   Usage:53%
+  /mnt/d               Total:225G   Used:101M   Free:225G   Usage:1%
+  /run/credentials/systemd-journald.service Total:1.0M   Used:0      Free:1.0M   Usage:0%
+  /run/credentials/systemd-resolved.service Total:1.0M   Used:0      Free:1.0M   Usage:0%
+  /run/credentials/getty@tty1.service Total:1.0M   Used:0      Free:1.0M   Usage:0%
+  /run/credentials/console-getty.service Total:1.0M   Used:0      Free:1.0M   Usage:0%
+
+🌐 NETWORK:
+  IP Address: 172.30.223.68
+
+⚙️  TOP 5 PROCESSES:
+  /usr/bin/containerd  CPU:0.2    MEM:0.5
+  /sbin/init           CPU:0.1    MEM:0.1
+  /usr/bin/dockerd     CPU:0.0    MEM:0.9
+  /usr/lib/systemd/systemd-udevd CPU:0.0    MEM:0.1
+  /usr/bin/python3     CPU:0.0    MEM:0.3
+
+🕐 UPTIME:
+up 6 minutes
+
+============================================
+   END OF REPORT
+============================================
